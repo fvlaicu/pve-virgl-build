@@ -1,7 +1,7 @@
 tuple=mesa=25.1.9-r105 libs=8af23f46e3d8b280 script=9dba02c8b8ba6e05 libva_minor=22 sources=gcc,elfutils,xz licenses=f90d3dbeef4721a9
-version=plex-vaapi_alpine3.22_mesa25.1.9-r0_virgl18
+version=plex-vaapi_alpine3.22_mesa25.1.9-r0_virgl19
 result=failed
 note=build exit 1
-at=1796467628
-fails=1
-run=20261205T104527Z
+at=1796498322
+fails=2
+run=20261205T191709Z
