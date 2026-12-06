@@ -1,5 +1,5 @@
-bundle=plex-vaapi_alpine3.22_mesa25.1.9-r0_virgl17
-built=2026-11-27T19:59:20Z
+bundle=plex-vaapi_alpine3.22_mesa25.1.9-r0_virgl20
+built=2026-12-06T01:02:30Z
 alpine_release=3.22.8
 mesa=25.1.9-r105
 alpine_mesa=25.1.9-r0
@@ -30,7 +30,7 @@ owner llvm20-libs 20.1.8-r0 index
 owner mesa 25.1.9-r105 local
 owner musl 1.2.5-r13 index
 owner spirv-tools 1.4.313.0-r0 index
-owner xz-libs 5.8.4-r0 index
+owner xz-libs 5.8.5-r0 index
 owner zlib 1.4-r0 index
 owner zstd-libs 1.6.0-r1 index
 # file <size> <path> <package>-<version>
@@ -50,7 +50,7 @@ file 87968 vaapi/lib/libelf.so.1 libelf-0.193-r0
 file 149184 vaapi/lib/libexpat.so.1 libexpat-2.11.0-r0
 file 43056 vaapi/lib/libffi.so.8 libffi-3.8.2-r0
 file 173920 vaapi/lib/libgcc_s.so.1 libgcc-14.2.0-r6
-file 231288 vaapi/lib/liblzma.so.5 xz-libs-5.8.4-r0
+file 235384 vaapi/lib/liblzma.so.5 xz-libs-5.8.5-r0
 file 51120 vaapi/lib/libmd.so.0 libmd-1.1.0-r0
 file 34496 vaapi/lib/libpciaccess.so.0 libpciaccess-0.18.1-r0
 file 2771336 vaapi/lib/libstdc++.so.6 libstdc++-14.2.0-r6
